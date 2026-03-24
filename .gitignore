@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Editor
+.cursor/
+
+# Docs — do not track Markdown in this repo
+*.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Generated / runtime artifacts
+outputs/
+experiments/
+mcp_log.jsonl
+notebooks/
